@@ -10,6 +10,6 @@ description: >
 info: |
     HashbangComment::
       #! SingleLineCommentChars[opt]
-flags: [module, raw]
+flags: [module]
 features: [hashbang]
 ---*/

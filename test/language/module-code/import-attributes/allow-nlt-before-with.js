@@ -21,7 +21,7 @@ negative:
   phase: resolution
   type: SyntaxError
 features: [import-attributes, globalThis]
-flags: [module, raw]
+flags: [module]
 ---*/
 
 throw "Test262: This statement should not be evaluated.";
